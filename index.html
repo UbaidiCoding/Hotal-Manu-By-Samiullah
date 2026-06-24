@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ubaidi Polao Restaurant Sukkur | Premium Desi Cuisine</title>
+  <meta name="description" content="Sukkur's finest desi restaurant. Authentic Sindhi Polao, Karahi, BBQ & more. Order online via WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       SECTION 1: STICKY TOP NAV
+  ═══════════════════════════════════════════════ -->
+  <nav class="topnav" id="topnav">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">🍛</span>
+        <div>
+          <span class="logo-name">UBAIDI POLAO</span>
+          <span class="logo-sub">RESTAURANT</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#menu-section">Menu</a>
+        <a href="#about-section">About</a>
+        <a href="#gallery-section">Gallery</a>
+        <a href="#contact-section">Contact</a>
+      </div>
+      <a href="tel:+923123717068" class="nav-cta">📞 Call Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#menu-section" onclick="closeMobileMenu()">Menu</a>
+      <a href="#about-section" onclick="closeMobileMenu()">About</a>
+      <a href="#gallery-section" onclick="closeMobileMenu()">Gallery</a>
+      <a href="#contact-section" onclick="closeMobileMenu()">Contact</a>
+      <a href="tel:+923123717068">📞 Call Now</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════
+       SECTION 2: HERO LANDING
+  ═══════════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?q=80&w=1400&auto=format&fit=crop" alt="Restaurant background" class="hero-bg-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🌶️ Est. 2018 · Sukkur, Sindh</div>
+      <h1 class="hero-title">
+        <span class="title-line1">The Taste of</span>
+        <span class="title-line2">Real Sindh</span>
+      </h1>
+      <p class="hero-subtitle">Authentic desi cuisine crafted from generations of Sindhi recipes. From slow-cooked Mutton Polao to sizzling BBQ — every dish is a story.</p>
+      <div class="hero-actions">
+        <button class="hero-btn-primary" onclick="document.getElementById('menu-section').scrollIntoView({behavior:'smooth'})">
+          🍽️ Order Now
+        </button>
+        <a href="https://wa.me/923123717068" target="_blank" class="hero-btn-secondary">
+          💬 WhatsApp Us
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Daily Orders</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">25+</span><span class="stat-label">Dishes</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">4.8★</span><span class="stat-label">Rating</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">6yr</span><span class="stat-label">Experience</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SECTION 3: FEATURE MARQUEE STRIP
+  ═══════════════════════════════════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>🍖 Mutton Polao</span><span class="sep">✦</span>
+      <span>🍗 Chicken Karahi</span><span class="sep">✦</span>
+      <span>🔥 BBQ Tikka</span><span class="sep">✦</span>
+      <span>🫓 Tandoori Naan</span><span class="sep">✦</span>
+      <span>🍲 Handi Qorma</span><span class="sep">✦</span>
+      <span>🥭 Mango Lassi</span><span class="sep">✦</span>
+      <span>🍮 Gajar Halwa</span><span class="sep">✦</span>
+      <span>🍛 Sindhi Biryani</span><span class="sep">✦</span>
+      <span>🍖 Mutton Polao</span><span class="sep">✦</span>
+      <span>🍗 Chicken Karahi</span><span class="sep">✦</span>
+      <span>🔥 BBQ Tikka</span><span class="sep">✦</span>
+      <span>🫓 Tandoori Naan</span><span class="sep">✦</span>
+      <span>🍲 Handi Qorma</span><span class="sep">✦</span>
+      <span>🥭 Mango Lassi</span><span class="sep">✦</span>
+      <span>🍮 Gajar Halwa</span><span class="sep">✦</span>
+      <span>🍛 Sindhi Biryani</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       SECTION 4: ABOUT / STORY
+  ═══════════════════════════════════════════════ -->
+  <section class="about-section" id="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=600&auto=format&fit=crop" alt="Restaurant interior">
+          </div>
+          <div class="about-img-side">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=400&auto=format&fit=crop" alt="Chef cooking">
+            <div class="about-badge-float">
+              <span class="badge-num">6</span>
+              <span class="badge-txt">Years of<br>Excellence</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-eyebrow">Our Story</span>
+          <h2 class="section-title">Born in Sukkur,<br>Made for Every Plate</h2>
+          <p class="about-body">What started as a small family dhaba in the heart of Sukkur has grown into the city's most trusted name for authentic desi cuisine. Every recipe is handed down — the Potli masala, the slow-cooked polao, the white karahi that nobody else gets right.</p>
+          <p class="about-body">We don't rush. The mutton simmers for hours. The tandoor runs all day. And every dish leaves the kitchen the way it was meant to — with the honest taste of Sindh.</p>
+          <div class="about-features">
+            <div class="feat-item">
+              <span class="feat-icon">🥩</span>
+              <div><strong>Fresh Daily</strong><p>All meat sourced locally every morning</p></div>
+            </div>
+            <div class="feat-item">
+              <span class="feat-icon">🌿</span>
+              <div><strong>No Shortcuts</strong><p>Whole spices, real ghee, no powdered shortcuts</p></div>
+            </div>
+            <div class="feat-item">
+              <span class="feat-icon">🏠</span>
+              <div><strong>Dine or Deliver</strong><p>Table service, takeaway & home delivery</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SECTION 5: GALLERY STRIP
+  ═══════════════════════════════════════════════ -->
+  <section class="gallery-section" id="gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Food Gallery</span>
+        <h2 class="section-title">Eat With Your Eyes First</h2>
+      </div>
+    </div>
+    <div class="gallery-scroll">
+      <div class="gallery-track">
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?q=80&w=500&auto=format&fit=crop" alt="Mutton Polao">
+          <div class="gallery-label">Mutton Polao</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1601050690597-df056fb4ce78?q=80&w=500&auto=format&fit=crop" alt="Chicken Karahi">
+          <div class="gallery-label">Chicken Karahi</div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=80&w=500&auto=format&fit=crop" alt="Seekh Kabab">
+          <div class="gallery-label">Seekh Kabab</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=500&auto=format&fit=crop" alt="Biryani">
+          <div class="gallery-label">Sindhi Biryani</div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1541658016709-82535e94bc69?q=80&w=500&auto=format&fit=crop" alt="Mango Lassi">
+          <div class="gallery-label">Mango Lassi</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=500&auto=format&fit=crop" alt="Mixed Grill">
+          <div class="gallery-label">Mixed Grill</div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1571167530149-c1105da4c2c0?q=80&w=500&auto=format&fit=crop" alt="Halwa">
+          <div class="gallery-label">Gajar Halwa</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?q=80&w=500&auto=format&fit=crop" alt="Naan">
+          <div class="gallery-label">Tandoori Naan</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SECTION 6: TEAM / CHEFS
+  ═══════════════════════════════════════════════ -->
+  <section class="team-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Our People</span>
+        <h2 class="section-title">The Hands Behind the Taste</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=300&auto=format&fit=crop" alt="Head Chef Rashid">
+          </div>
+          <div class="team-info">
+            <h4>Ustad Rashid Khan</h4>
+            <span>Head Chef · 20 Years Experience</span>
+            <p>Master of Sindhi Polao and slow-cooked handi dishes. His Potli masala recipe is a family secret.</p>
+          </div>
+        </div>
+        <div class="team-card featured-card">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?q=80&w=300&auto=format&fit=crop" alt="Restaurant Owner">
+          </div>
+          <div class="team-info">
+            <h4>Muhammad Ubaidi</h4>
+            <span>Founder & Owner</span>
+            <p>The vision behind Sukkur's favorite restaurant — built on honest food, fair prices, and desi hospitality.</p>
+          </div>
+          <div class="founder-tag">Founder</div>
+        </div>
+        <div class="team-card">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=300&auto=format&fit=crop" alt="BBQ Chef Imran">
+          </div>
+          <div class="team-info">
+            <h4>Ustad Imran Siddiqui</h4>
+            <span>BBQ & Tandoor Specialist</span>
+            <p>Every skewer, every boti, every naan — Imran's live coal craft is what draws the evening crowds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SECTION 7: POS MENU SYSTEM
+  ═══════════════════════════════════════════════ -->
+  <section class="menu-section" id="menu-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Full Menu</span>
+        <h2 class="section-title">What Would You Like?</h2>
+        <p class="section-sub">Browse by category or search for your favourite dish</p>
+      </div>
+    </div>
+
+    <div class="pos-wrapper">
+      <div class="search-row">
+        <input type="text" class="search" id="search" placeholder="🔍 Search any dish...">
+      </div>
+      <div id="categories" class="category-container"></div>
+      <div class="menu-grid" id="menu"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SECTION 8: TESTIMONIALS
+  ═══════════════════════════════════════════════ -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Customer Reviews</span>
+        <h2 class="section-title">What Sukkur Says</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Ubaidi ka Mutton Polao is literally the best in all of Sindh. I travel from Hyderabad just for this."</p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=80&auto=format&fit=crop" alt="Ali">
+            <div><strong>Ali Hassan</strong><span>Hyderabad</span></div>
+          </div>
+        </div>
+        <div class="review-card highlight-review">
+          <div class="stars">★★★★★</div>
+          <p>"WhatsApp order system is so smart and easy. Placed the order, food arrived hot in 25 minutes. Amazing service!"</p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=80&auto=format&fit=crop" alt="Sara">
+            <div><strong>Sara Memon</strong><span>Sukkur</span></div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"White Karahi aur fresh naan — bilkul desi andaz mein. No oil overload, clean taste. Will come again!"</p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=80&auto=format&fit=crop" alt="Farhan">
+            <div><strong>Farhan Soomro</strong><span>Rohri</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SECTION 9: CONTACT / LOCATION
+  ═══════════════════════════════════════════════ -->
+  <section class="contact-section" id="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">Find Us</span>
+          <h2 class="section-title">Visit the Restaurant</h2>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="ci-icon">📍</span>
+              <div><strong>Address</strong><p>Main Minara Road, Near Clock Tower, Sukkur, Sindh 65200</p></div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">🕐</span>
+              <div><strong>Hours</strong><p>Mon–Sun: 11:00 AM – 12:00 AM (Midnight)</p></div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">📞</span>
+              <div><strong>Phone / WhatsApp</strong><p><a href="tel:+923123717068">+92 312 3717068</a></p></div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">🛵</span>
+              <div><strong>Home Delivery</strong><p>Within 5km radius · Rs 50 delivery charge</p></div>
+            </div>
+          </div>
+          <div class="social-row">
+            <a href="https://wa.me/923123717068" class="soc-btn whatsapp-soc">💬 WhatsApp Order</a>
+            <a href="tel:+923123717068" class="soc-btn call-soc">📞 Call Now</a>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57756.0!2d68.8574!3d27.7053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x394095b0c0c53f41%3A0x0!2sSukkur%2C+Sindh!5e0!3m2!1sen!2spk!4v1"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon">🍛</span>
+          <div>
+            <div class="logo-name">UBAIDI POLAO RESTAURANT</div>
+            <div class="logo-sub">Sukkur · Est. 2018</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about-section">About</a>
+          <a href="#menu-section">Menu</a>
+          <a href="#contact-section">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Ubaidi Polao Restaurant. All rights reserved.</p>
+        <p class="powered">Powered by <a href="https://devsamiubaidi.netlify.app" target="_blank">Ubaidi IT Community SamiullahSamejo</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════
+       FLOATING CART BAR
+  ═══════════════════════════════════════════════ -->
+  <div class="cart-bar" id="cartBar" style="display: none;">
+    <div class="cart-info">
+      <p id="cartCount">0 Items</p>
+      <h4 id="cartTotalDisplay">Rs 0</h4>
+    </div>
+    <button class="view-btn" onclick="toggleModal(true)">🛒 View Order & Pay</button>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       CART MODAL
+  ═══════════════════════════════════════════════ -->
+  <div class="modal" id="cartModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <h3>Order Summary</h3>
+          <p style="font-size:12px; color:#888; margin-top:2px;">Ubaidi Polao Restaurant</p>
+        </div>
+        <button onclick="toggleModal(false)" class="close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div id="cartItemsList"></div>
+      <div class="order-controls">
+        <label for="orderType">Order Type / Table:</label>
+        <select id="orderType">
+          <option value="Takeaway / Parcel">Takeaway / Parcel</option>
+          <option value="Home Delivery">Home Delivery</option>
+          <option value="Table 1">Table 1</option>
+          <option value="Table 2">Table 2</option>
+          <option value="Table 3">Table 3</option>
+          <option value="Table 4">Table 4</option>
+          <option value="VIP Lounge">VIP Lounge</option>
+        </select>
+        <label for="orderNotes">Special Instructions:</label>
+        <input type="text" id="orderNotes" placeholder="e.g., Less spice, extra raita...">
+      </div>
+      <div class="bill-summary">
+        <div class="summary-line"><span>Subtotal:</span><span id="sumSubtotal">Rs 0</span></div>
+        <div class="summary-line"><span>Sindh Sales Tax / GST (13%):</span><span id="sumGst">Rs 0</span></div>
+        <div class="summary-line"><span>Service Charge:</span><span id="sumService">Rs 50</span></div>
+        <div class="summary-line total"><span>Net Payable:</span><span id="sumNetTotal">Rs 0</span></div>
+      </div>
+      <button class="whatsapp-send-btn" onclick="sendWhatsAppInvoice()">
+        💬 Send to WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
